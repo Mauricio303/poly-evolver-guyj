@@ -2,7 +2,7 @@
 
 ![Poly Evolver Hardware UI](docs/poly_evolver_ui.png)
 
-Plugin nativo **VST3 / AU / Standalone** en **C++20 + JUCE 8**, modelado fielmente a partir de la arquitectura híbrida analógico-digital y estética física del legendario **Dave Smith Instruments Poly Evolver Keyboard**, con un banco curado de **24 presets estilo Guy J / Lost & Found / Bedrock**.
+Plugin nativo **VST3 / AU / Standalone** en **C++20 + JUCE 8**, modelado fielmente a partir de la arquitectura híbrida analógico-digital y estética física del legendario **Dave Smith Instruments Poly Evolver Keyboard**, con un banco curado de **48 presets estilo Guy J / Lost & Found / Bedrock / Sudbeat**.
 
 ---
 
@@ -35,7 +35,7 @@ Plugin nativo **VST3 / AU / Standalone** en **C++20 + JUCE 8**, modelado fielmen
 
 ---
 
-## Banco de 24 Presets Estilo Guy J / Lost & Found
+## Banco de 48 Presets Estilo Guy J / Progressive House (4 Bancos × 12)
 
 | # | Preset | Categoría | Carácter Sonoro |
 |---|---|---|---|
@@ -63,6 +63,30 @@ Plugin nativo **VST3 / AU / Standalone** en **C++20 + JUCE 8**, modelado fielmen
 | 22 | **GJ 22 - Dark Underground Chord** | Stab / FX | Acorde oscuro 12-bit con barrido de HPF |
 | 23 | **GJ 23 - Psychedelic Feedback Swell** | Stab / FX | Riser/swell resonante para subidas de breakdown |
 | 24 | **GJ 24 - Init Poly Evolver** | Init | Patch limpio inicializado para diseño sonoro desde cero |
+| 25 | **GJ 25 - Lamur Hypnotic Arp** | Sequence | Arpegio rodante 16/11 con brillo VS Flute y ecos 1/8 con puntillo |
+| 26 | **GJ 26 - Armadillo Polyrhythm** | Sequence | Groove polimétrico 16/11/7 de cutoff, morphing wavetable y paneo |
+| 27 | **GJ 27 - Heliscope Modular Seq** | Sequence | Secuencia modular con Hard Sync Osc 2, FM metálica y ping-pong |
+| 28 | **GJ 28 - Small Alarms Pulse** | Sequence | Pulso medio-grave resonante 2-pole con PWM y envíos dub |
+| 29 | **GJ 29 - Sudbeat Night Driver** | Sequence | Línea de bajo rodante oscura con saltos de octava estilo Sudbeat |
+| 30 | **GJ 30 - Dandelion Shimmer Arp** | Sequence | Arpegio cristalino de campana VS + marimba para subidas emotivas |
+| 31 | **GJ 31 - Mirage Rolling Sub** | Bass | Sub-bajo progressive ultra limpio con pegada analógica Curtis |
+| 32 | **GJ 32 - Lost & Found Warm Pluck** | Bass | Pluck analógico redondo para acordes y arpegios progresivos |
+| 33 | **GJ 33 - Memento Deep Mid-Bass** | Bass | Bajo híbrido con carácter y Filter Split estéreo animado por LFO |
+| 34 | **GJ 34 - Cordoba Underground Sub** | Bass | Sub-bajo profundo con sutil capa armónica de quinta VS |
+| 35 | **GJ 35 - Woody Analog Marimba Bass** | Bass | Bajo pluck orgánico mezclando triángulo analógico y VS Marimba |
+| 36 | **GJ 36 - Drifting Memory Pad** | Pad | Pad de breakdown ultra amplio con morphing vocal y coro VS |
+| 37 | **GJ 37 - Last Standing Horizon** | Pad | Pad melancólico de atardecer con filtro 2-pole aireado y Tuned FB |
+| 38 | **GJ 38 - Early Morning Mist** | Pad | Colchón ambiental paso-alto con VS Air Breath y shimmer cristalino |
+| 39 | **GJ 39 - Nirvana Analog Choir** | Pad | Coro híbrido aterciopelado con morphing lento en Env 3 y Osc Slop |
+| 40 | **GJ 40 - Deep Sea Sub-Pad** | Pad | Cama grave/media de tensión progresiva para mezclas largas de 32 compases |
+| 41 | **GJ 41 - August Melodic Lead** | Lead | Lead progresivo emotivo con glide sedoso, vibrato y delay amplio |
+| 42 | **GJ 42 - Save Me Poly Keys** | Lead | Teclas polifónicas nostálgicas estilo Sequential con transiente 12-bit |
+| 43 | **GJ 43 - Geko Liquid Acid Hook** | Lead | Lead ácido líquido 4-pole con Audio-Rate Cutoff FM y drive |
+| 44 | **GJ 44 - High Euphoric Synth Lead** | Lead | Lead Unison de 4 voces enorme para drops de hora pico |
+| 45 | **GJ 45 - Velvet Glass Rhodes** | Lead | Piano eléctrico FM/VS soñador con autopan estéreo y eco 1/8 con puntillo |
+| 46 | **GJ 46 - Veko Dub Echo Chord** | Stab / FX | Stab menor-9 underground empapado en cross-feedback HPF estéreo |
+| 47 | **GJ 47 - Mod Tuned Resonator Hit** | Stab / FX | Hit psicodélico con Tuned Feedback + Grunge y cola estéreo |
+| 48 | **GJ 48 - Breakdown Tension Riser** | Stab / FX | Riser auto-oscilante Curtis + Osc 2 Sync + ruido para subidas épicas |
 
 ---
 

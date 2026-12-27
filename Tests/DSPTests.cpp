@@ -100,17 +100,17 @@ int main() {
               "4x16 Step Sequencer clock (ticks=" + std::to_string(ticks) + ") & polymeter Reset loop");
     }
 
-    // 5. Render & Audit ALL 24 Guy J Presets!
+    // 5. Render & Audit ALL 48 Guy J Presets!
     {
         auto presets = createGuyJPresetBank();
-        CHECK(presets.size() == 24, "Guy J preset bank contains 24 curated presets");
+        CHECK(presets.size() == 48, "Guy J preset bank contains 48 curated presets");
 
         EvolverSynth synth;
         synth.prepare(kSR);
         synth.setHostTransport(122.0f, true);
 
         bool allPresetsHealthy = true;
-        std::cout << "\n--- Auditing All 24 Guy J Signature Presets (2.0s chord/sequence render each) ---\n";
+        std::cout << "\n--- Auditing All 48 Guy J Signature Presets (2.0s chord/sequence render each) ---\n";
 
         for (size_t idx = 0; idx < presets.size(); ++idx) {
             const auto& pr = presets[idx];
@@ -154,12 +154,12 @@ int main() {
             if (!ok) allPresetsHealthy = false;
 
             std::cout << (ok ? "  [OK] " : "  [!!] ")
-                      << std::left << std::setw(36) << pr.name
+                      << std::left << std::setw(38) << pr.name
                       << " | Peak: " << std::fixed << std::setprecision(3) << peak
                       << " | RMS: " << std::setw(6) << std::setprecision(1) << rmsDb << " dB"
                       << " | Stereo: " << std::setprecision(2) << stereoWidth << "\n";
         }
-        CHECK(allPresetsHealthy, "All 24 Guy J presets pass NaN/Inf, headroom, RMS, and stereo verification");
+        CHECK(allPresetsHealthy, "All 48 Guy J presets pass NaN/Inf, headroom, RMS, and stereo verification");
     }
 
     // 6. Real-Time CPU Performance Benchmark (8 active voices + 3-tap delay + tuned FB + space)

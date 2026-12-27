@@ -122,18 +122,20 @@ PolyEvolverAudioProcessorEditor::PolyEvolverAudioProcessorEditor(PolyEvolverAudi
         addAndMakeVisible(*polyLedBtns_[static_cast<size_t>(i)]);
     }
 
-    // 3x4 Quick-Program Bank Keypad (Programs 1-12 or 13-24 toggle)
+    // 3x4 Quick-Program Bank Keypad (cycles Banks A:1-12, B:13-24, C:25-36, D:37-48)
     for (int i = 0; i < 12; ++i) {
         auto& kb = keypadBtns_[static_cast<size_t>(i)];
         kb.setButtonText(juce::String(i + 1));
         kb.onClick = [this, i]() {
+            int n = processor_.getNumPrograms();
+            if (n <= 0) return;
             int cur = processor_.getCurrentProgram();
-            // Clicking same keypad number toggles Bank A (0..11) vs Bank B (12..23)
-            int target = (cur == i) ? (i + 12) : i;
-            if (target < processor_.getNumPrograms()) {
-                processor_.loadPreset(target);
-                syncPresetUi();
-            }
+            int curBank = cur / 12;
+            int numBanks = std::max(1, (n + 11) / 12);
+            int targetBank = ((cur % 12) == i) ? ((curBank + 1) % numBanks) : curBank;
+            int target = std::clamp(targetBank * 12 + i, 0, n - 1);
+            processor_.loadPreset(target);
+            syncPresetUi();
         };
         addAndMakeVisible(kb);
     }
